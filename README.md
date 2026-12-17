@@ -72,11 +72,7 @@ Notebook 里的 `> 👩‍🏫 老师提示` 是给老师的节奏与互动建�
 ## 怎么打开这些 Notebook？
 
 ### 方法一：Cloud Studio（不用安装，推荐学生用）
-从课程页进入对应的章节，打开该课文件夹里的 `.ipynb`，选择 Python 3 内核就能运行。
-第一次打开时，先在终端运行一次下面的命令，装好套件和中文字体：
-```bash
-bash setup.sh
-```
+从课程页进入对应的章节，点 **开始学习**，打开该课文件夹里的 `.ipynb`，右上角选择 Python 3 内核就能运行。需要的套件和中文字体都已经装好。
 
 ### 方法二：在自己电脑上
 1. 安装 [Anaconda](https://www.anaconda.com/download)（已包含 Python、Jupyter、NumPy、Pandas、Matplotlib、scikit-learn，不用再装别的）
